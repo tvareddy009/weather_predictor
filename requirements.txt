@@ -1,0 +1,19 @@
+# Core numerical + ML
+numpy
+tensorflow
+joblib
+
+# Image processing
+opencv-python
+Pillow
+
+# Raspberry Pi camera (libcamera stack)
+picamera2
+
+# Sensors
+adafruit-blinka
+adafruit-circuitpython-dht
+RPi.GPIO
+
+# SPI / ADC
+spidev

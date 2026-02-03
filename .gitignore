@@ -1,0 +1,8 @@
+weatherenv/
+__pycache__/
+*.pyc
+images/captured.jpg
+*.h5
+*.tflite
+*.pkl
+.DS_Store
